@@ -18,7 +18,7 @@ The selection discipline is **inverted** between modes (completeness vs focus) �
 ## Process
 
 1. **Select + outline** — choose which findings the report is about and in what order. This is a scientific judgment and a **human checkpoint** (doc 02.8): the scientist decides. For a research report, default to `validated` findings; an `exploratory` finding may appear only with its phase and caveats intact.
-2. **Dispatch per section** — hand each logical section to a writer/reviewer pair with a **shared spec** (glossary, defined abbreviations, the agreed narrative) so parallel writers don't drift or repeat each other. (Writer/report-reviewer agents arrive with the reporting subsystem; until then, draft and self-review against `conventions/` and doc 07.)
+2. **Dispatch per section** — hand each logical section to a writer/reviewer pair with a **shared spec** (glossary, defined abbreviations, the agreed narrative) so parallel writers don't drift or repeat each other. Dispatch a **`writer`** agent per section and a fresh **`report-reviewer`** to review it; the procedure is the **report-writing** skill. Do not draft or self-review a section in the main session — the reviewer is the gate that stops overstated claims.
 3. **Write / review / iterate** until each section passes review.
 4. **Coherence / editor pass** — real editing, not concatenation: resolve repetition, terminology drift, cross-references.
 5. **Assemble** the final markdown under `reports/`. Write the **abstract last**.

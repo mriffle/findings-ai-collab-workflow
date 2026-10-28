@@ -15,7 +15,7 @@ Standing rule for this stage and the whole workflow: **assume nothing, verify ev
 
 ## Build robust, tested loaders
 
-Build loaders (in `scripts/`, seeding from the `lib/` loader template where one exists — otherwise write to `conventions/coding.md` + `conventions/correctness.md`; `lib/` templates arrive in phase E) that load **both the data and the metadata** and **correctly pair every sample with its metadata description**. Hold this code to the maximum (doc 05): type hints + a type checker, lint/format, seeds recorded, logging over print, fail-loud on shape mismatch or silent NA coercion. Dispatch the **coder** and **code-reviewer** agents for this where available; otherwise write and self-review against `conventions/` directly.
+Build loaders (in `scripts/`, seeding from the `lib/` `wide-data-loader` template when the data is a wide feature×sample matrix — otherwise write from scratch to `conventions/coding.md` + `conventions/correctness.md`, still targeting the `Dataset` contract) that load **both the data and the metadata** and **correctly pair every sample with its metadata description**. Hold this code to the maximum (doc 05): type hints + a type checker, lint/format, seeds recorded, logging over print, fail-loud on shape mismatch or silent NA coercion. Dispatch the **coder** agent to write the loaders and a fresh **code-reviewer** to review them. Do not write or self-review loader code in the main session: a loader bug is common-mode (the verifier reads data through the same loader), so the independent review is the gate.
 
 ## Data loading is two obligations — both must pass
 
